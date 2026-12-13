@@ -427,5 +427,1592 @@
   "w": 13,
   "h": 16,
   "frames": 1
+ },
+ {
+  "name": "tile_200",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 128,
+  "y": 48,
+  "w": 16,
+  "h": 16,
+  "frames": 1
+ },
+ {
+  "name": "tile_196",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 64,
+  "y": 48,
+  "w": 16,
+  "h": 16,
+  "frames": 1
+ },
+ {
+  "name": "tile_260",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 64,
+  "y": 64,
+  "w": 16,
+  "h": 16,
+  "frames": 1
+ },
+ {
+  "name": "tile_198",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 96,
+  "y": 48,
+  "w": 16,
+  "h": 16,
+  "frames": 1
+ },
+ {
+  "name": "tile_193",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 16,
+  "y": 48,
+  "w": 16,
+  "h": 16,
+  "frames": 1
+ },
+ {
+  "name": "tile_129_4",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 16,
+  "y": 32,
+  "w": 16,
+  "h": 16,
+  "frames": 1,
+  "pieces": [
+   {
+    "sheet": "spr_tileset_sunnysideworld_16px",
+    "x": 16,
+    "y": 32,
+    "w": 16,
+    "h": 16,
+    "ox": 0,
+    "oy": 0,
+    "t": 4
+   }
+  ]
+ },
+ {
+  "name": "tile_259",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 48,
+  "y": 64,
+  "w": 16,
+  "h": 16,
+  "frames": 1
+ },
+ {
+  "name": "tile_262",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 96,
+  "y": 64,
+  "w": 16,
+  "h": 16,
+  "frames": 1
+ },
+ {
+  "name": "tile_261",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 80,
+  "y": 64,
+  "w": 16,
+  "h": 16,
+  "frames": 1
+ },
+ {
+  "name": "tile_263",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 112,
+  "y": 64,
+  "w": 16,
+  "h": 16,
+  "frames": 1
+ },
+ {
+  "name": "tile_266",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 160,
+  "y": 64,
+  "w": 16,
+  "h": 16,
+  "frames": 1
+ },
+ {
+  "name": "tile_267_4",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 176,
+  "y": 64,
+  "w": 16,
+  "h": 16,
+  "frames": 1,
+  "pieces": [
+   {
+    "sheet": "spr_tileset_sunnysideworld_16px",
+    "x": 176,
+    "y": 64,
+    "w": 16,
+    "h": 16,
+    "ox": 0,
+    "oy": 0,
+    "t": 4
+   }
+  ]
+ },
+ {
+  "name": "tile_203",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 176,
+  "y": 48,
+  "w": 16,
+  "h": 16,
+  "frames": 1
+ },
+ {
+  "name": "tile_266_1",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 160,
+  "y": 64,
+  "w": 16,
+  "h": 16,
+  "frames": 1,
+  "pieces": [
+   {
+    "sheet": "spr_tileset_sunnysideworld_16px",
+    "x": 160,
+    "y": 64,
+    "w": 16,
+    "h": 16,
+    "ox": 0,
+    "oy": 0,
+    "t": 1
+   }
+  ]
+ },
+ {
+  "name": "tile_147_1",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 304,
+  "y": 32,
+  "w": 16,
+  "h": 16,
+  "frames": 1,
+  "pieces": [
+   {
+    "sheet": "spr_tileset_sunnysideworld_16px",
+    "x": 304,
+    "y": 32,
+    "w": 16,
+    "h": 16,
+    "ox": 0,
+    "oy": 0,
+    "t": 1
+   }
+  ]
+ },
+ {
+  "name": "tile_147",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 304,
+  "y": 32,
+  "w": 16,
+  "h": 16,
+  "frames": 1
+ },
+ {
+  "name": "tile_148",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 320,
+  "y": 32,
+  "w": 16,
+  "h": 16,
+  "frames": 1
+ },
+ {
+  "name": "tile_403_1",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 304,
+  "y": 96,
+  "w": 16,
+  "h": 16,
+  "frames": 1,
+  "pieces": [
+   {
+    "sheet": "spr_tileset_sunnysideworld_16px",
+    "x": 304,
+    "y": 96,
+    "w": 16,
+    "h": 16,
+    "ox": 0,
+    "oy": 0,
+    "t": 1
+   }
+  ]
+ },
+ {
+  "name": "tile_403",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 304,
+  "y": 96,
+  "w": 16,
+  "h": 16,
+  "frames": 1
+ },
+ {
+  "name": "tile_403_3",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 304,
+  "y": 96,
+  "w": 16,
+  "h": 16,
+  "frames": 1,
+  "pieces": [
+   {
+    "sheet": "spr_tileset_sunnysideworld_16px",
+    "x": 304,
+    "y": 96,
+    "w": 16,
+    "h": 16,
+    "ox": 0,
+    "oy": 0,
+    "t": 3
+   }
+  ]
+ },
+ {
+  "name": "tile_403_2",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 304,
+  "y": 96,
+  "w": 16,
+  "h": 16,
+  "frames": 1,
+  "pieces": [
+   {
+    "sheet": "spr_tileset_sunnysideworld_16px",
+    "x": 304,
+    "y": 96,
+    "w": 16,
+    "h": 16,
+    "ox": 0,
+    "oy": 0,
+    "t": 2
+   }
+  ]
+ },
+ {
+  "name": "tile_148_4",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 320,
+  "y": 32,
+  "w": 16,
+  "h": 16,
+  "frames": 1,
+  "pieces": [
+   {
+    "sheet": "spr_tileset_sunnysideworld_16px",
+    "x": 320,
+    "y": 32,
+    "w": 16,
+    "h": 16,
+    "ox": 0,
+    "oy": 0,
+    "t": 4
+   }
+  ]
+ },
+ {
+  "name": "tile_148_6",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 320,
+  "y": 32,
+  "w": 16,
+  "h": 16,
+  "frames": 1,
+  "pieces": [
+   {
+    "sheet": "spr_tileset_sunnysideworld_16px",
+    "x": 320,
+    "y": 32,
+    "w": 16,
+    "h": 16,
+    "ox": 0,
+    "oy": 0,
+    "t": 6
+   }
+  ]
+ },
+ {
+  "name": "tile_76",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 192,
+  "y": 16,
+  "w": 16,
+  "h": 16,
+  "frames": 1
+ },
+ {
+  "name": "tile_77_3",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 208,
+  "y": 16,
+  "w": 16,
+  "h": 16,
+  "frames": 1,
+  "pieces": [
+   {
+    "sheet": "spr_tileset_sunnysideworld_16px",
+    "x": 208,
+    "y": 16,
+    "w": 16,
+    "h": 16,
+    "ox": 0,
+    "oy": 0,
+    "t": 3
+   }
+  ]
+ },
+ {
+  "name": "tile_77_2",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 208,
+  "y": 16,
+  "w": 16,
+  "h": 16,
+  "frames": 1,
+  "pieces": [
+   {
+    "sheet": "spr_tileset_sunnysideworld_16px",
+    "x": 208,
+    "y": 16,
+    "w": 16,
+    "h": 16,
+    "ox": 0,
+    "oy": 0,
+    "t": 2
+   }
+  ]
+ },
+ {
+  "name": "tile_196_3",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 64,
+  "y": 48,
+  "w": 16,
+  "h": 16,
+  "frames": 1,
+  "pieces": [
+   {
+    "sheet": "spr_tileset_sunnysideworld_16px",
+    "x": 64,
+    "y": 48,
+    "w": 16,
+    "h": 16,
+    "ox": 0,
+    "oy": 0,
+    "t": 3
+   }
+  ]
+ },
+ {
+  "name": "tile_200_2",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 128,
+  "y": 48,
+  "w": 16,
+  "h": 16,
+  "frames": 1,
+  "pieces": [
+   {
+    "sheet": "spr_tileset_sunnysideworld_16px",
+    "x": 128,
+    "y": 48,
+    "w": 16,
+    "h": 16,
+    "ox": 0,
+    "oy": 0,
+    "t": 2
+   }
+  ]
+ },
+ {
+  "name": "tile_260_2",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 64,
+  "y": 64,
+  "w": 16,
+  "h": 16,
+  "frames": 1,
+  "pieces": [
+   {
+    "sheet": "spr_tileset_sunnysideworld_16px",
+    "x": 64,
+    "y": 64,
+    "w": 16,
+    "h": 16,
+    "ox": 0,
+    "oy": 0,
+    "t": 2
+   }
+  ]
+ },
+ {
+  "name": "tile_77",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 208,
+  "y": 16,
+  "w": 16,
+  "h": 16,
+  "frames": 1
+ },
+ {
+  "name": "tile_77_1",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 208,
+  "y": 16,
+  "w": 16,
+  "h": 16,
+  "frames": 1,
+  "pieces": [
+   {
+    "sheet": "spr_tileset_sunnysideworld_16px",
+    "x": 208,
+    "y": 16,
+    "w": 16,
+    "h": 16,
+    "ox": 0,
+    "oy": 0,
+    "t": 1
+   }
+  ]
+ },
+ {
+  "name": "tile_69",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 80,
+  "y": 16,
+  "w": 16,
+  "h": 16,
+  "frames": 1
+ },
+ {
+  "name": "tile_71",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 112,
+  "y": 16,
+  "w": 16,
+  "h": 16,
+  "frames": 1
+ },
+ {
+  "name": "tile_72",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 128,
+  "y": 16,
+  "w": 16,
+  "h": 16,
+  "frames": 1
+ },
+ {
+  "name": "tile_339",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 304,
+  "y": 80,
+  "w": 16,
+  "h": 16,
+  "frames": 1
+ },
+ {
+  "name": "tile_339_3",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 304,
+  "y": 80,
+  "w": 16,
+  "h": 16,
+  "frames": 1,
+  "pieces": [
+   {
+    "sheet": "spr_tileset_sunnysideworld_16px",
+    "x": 304,
+    "y": 80,
+    "w": 16,
+    "h": 16,
+    "ox": 0,
+    "oy": 0,
+    "t": 3
+   }
+  ]
+ },
+ {
+  "name": "tile_339_4",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 304,
+  "y": 80,
+  "w": 16,
+  "h": 16,
+  "frames": 1,
+  "pieces": [
+   {
+    "sheet": "spr_tileset_sunnysideworld_16px",
+    "x": 304,
+    "y": 80,
+    "w": 16,
+    "h": 16,
+    "ox": 0,
+    "oy": 0,
+    "t": 4
+   }
+  ]
+ },
+ {
+  "name": "tile_339_7",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 304,
+  "y": 80,
+  "w": 16,
+  "h": 16,
+  "frames": 1,
+  "pieces": [
+   {
+    "sheet": "spr_tileset_sunnysideworld_16px",
+    "x": 304,
+    "y": 80,
+    "w": 16,
+    "h": 16,
+    "ox": 0,
+    "oy": 0,
+    "t": 7
+   }
+  ]
+ },
+ {
+  "name": "tile_340",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 320,
+  "y": 80,
+  "w": 16,
+  "h": 16,
+  "frames": 1
+ },
+ {
+  "name": "tile_340_3",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 320,
+  "y": 80,
+  "w": 16,
+  "h": 16,
+  "frames": 1,
+  "pieces": [
+   {
+    "sheet": "spr_tileset_sunnysideworld_16px",
+    "x": 320,
+    "y": 80,
+    "w": 16,
+    "h": 16,
+    "ox": 0,
+    "oy": 0,
+    "t": 3
+   }
+  ]
+ },
+ {
+  "name": "tile_340_4",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 320,
+  "y": 80,
+  "w": 16,
+  "h": 16,
+  "frames": 1,
+  "pieces": [
+   {
+    "sheet": "spr_tileset_sunnysideworld_16px",
+    "x": 320,
+    "y": 80,
+    "w": 16,
+    "h": 16,
+    "ox": 0,
+    "oy": 0,
+    "t": 4
+   }
+  ]
+ },
+ {
+  "name": "tile_340_7",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 320,
+  "y": 80,
+  "w": 16,
+  "h": 16,
+  "frames": 1,
+  "pieces": [
+   {
+    "sheet": "spr_tileset_sunnysideworld_16px",
+    "x": 320,
+    "y": 80,
+    "w": 16,
+    "h": 16,
+    "ox": 0,
+    "oy": 0,
+    "t": 7
+   }
+  ]
+ },
+ {
+  "name": "tile_403_4",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 304,
+  "y": 96,
+  "w": 16,
+  "h": 16,
+  "frames": 1,
+  "pieces": [
+   {
+    "sheet": "spr_tileset_sunnysideworld_16px",
+    "x": 304,
+    "y": 96,
+    "w": 16,
+    "h": 16,
+    "ox": 0,
+    "oy": 0,
+    "t": 4
+   }
+  ]
+ },
+ {
+  "name": "tile_403_7",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 304,
+  "y": 96,
+  "w": 16,
+  "h": 16,
+  "frames": 1,
+  "pieces": [
+   {
+    "sheet": "spr_tileset_sunnysideworld_16px",
+    "x": 304,
+    "y": 96,
+    "w": 16,
+    "h": 16,
+    "ox": 0,
+    "oy": 0,
+    "t": 7
+   }
+  ]
+ },
+ {
+  "name": "tile_396",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 192,
+  "y": 96,
+  "w": 16,
+  "h": 16,
+  "frames": 1
+ },
+ {
+  "name": "tile_396_1",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 192,
+  "y": 96,
+  "w": 16,
+  "h": 16,
+  "frames": 1,
+  "pieces": [
+   {
+    "sheet": "spr_tileset_sunnysideworld_16px",
+    "x": 192,
+    "y": 96,
+    "w": 16,
+    "h": 16,
+    "ox": 0,
+    "oy": 0,
+    "t": 1
+   }
+  ]
+ },
+ {
+  "name": "tile_332",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 192,
+  "y": 80,
+  "w": 16,
+  "h": 16,
+  "frames": 1
+ },
+ {
+  "name": "tile_330",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 160,
+  "y": 80,
+  "w": 16,
+  "h": 16,
+  "frames": 1
+ },
+ {
+  "name": "tile_331",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 176,
+  "y": 80,
+  "w": 16,
+  "h": 16,
+  "frames": 1
+ },
+ {
+  "name": "tile_395",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 176,
+  "y": 96,
+  "w": 16,
+  "h": 16,
+  "frames": 1
+ },
+ {
+  "name": "tile_341",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 336,
+  "y": 80,
+  "w": 16,
+  "h": 16,
+  "frames": 1
+ },
+ {
+  "name": "tile_341_1",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 336,
+  "y": 80,
+  "w": 16,
+  "h": 16,
+  "frames": 1,
+  "pieces": [
+   {
+    "sheet": "spr_tileset_sunnysideworld_16px",
+    "x": 336,
+    "y": 80,
+    "w": 16,
+    "h": 16,
+    "ox": 0,
+    "oy": 0,
+    "t": 1
+   }
+  ]
+ },
+ {
+  "name": "tile_449",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 16,
+  "y": 112,
+  "w": 16,
+  "h": 16,
+  "frames": 1
+ },
+ {
+  "name": "tile_450",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 32,
+  "y": 112,
+  "w": 16,
+  "h": 16,
+  "frames": 1
+ },
+ {
+  "name": "tile_451",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 48,
+  "y": 112,
+  "w": 16,
+  "h": 16,
+  "frames": 1
+ },
+ {
+  "name": "tile_453",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 80,
+  "y": 112,
+  "w": 16,
+  "h": 16,
+  "frames": 1
+ },
+ {
+  "name": "tile_513",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 16,
+  "y": 128,
+  "w": 16,
+  "h": 16,
+  "frames": 1
+ },
+ {
+  "name": "tile_452",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 64,
+  "y": 112,
+  "w": 16,
+  "h": 16,
+  "frames": 1
+ },
+ {
+  "name": "tile_517",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 80,
+  "y": 128,
+  "w": 16,
+  "h": 16,
+  "frames": 1
+ },
+ {
+  "name": "tile_454",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 96,
+  "y": 112,
+  "w": 16,
+  "h": 16,
+  "frames": 1
+ },
+ {
+  "name": "tile_515",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 48,
+  "y": 128,
+  "w": 16,
+  "h": 16,
+  "frames": 1
+ },
+ {
+  "name": "tile_456",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 128,
+  "y": 112,
+  "w": 16,
+  "h": 16,
+  "frames": 1
+ },
+ {
+  "name": "tile_516",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 64,
+  "y": 128,
+  "w": 16,
+  "h": 16,
+  "frames": 1
+ },
+ {
+  "name": "tile_518",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 96,
+  "y": 128,
+  "w": 16,
+  "h": 16,
+  "frames": 1
+ },
+ {
+  "name": "tile_519",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 112,
+  "y": 128,
+  "w": 16,
+  "h": 16,
+  "frames": 1
+ },
+ {
+  "name": "tile_457",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 144,
+  "y": 112,
+  "w": 16,
+  "h": 16,
+  "frames": 1
+ },
+ {
+  "name": "tile_457_1",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 144,
+  "y": 112,
+  "w": 16,
+  "h": 16,
+  "frames": 1,
+  "pieces": [
+   {
+    "sheet": "spr_tileset_sunnysideworld_16px",
+    "x": 144,
+    "y": 112,
+    "w": 16,
+    "h": 16,
+    "ox": 0,
+    "oy": 0,
+    "t": 1
+   }
+  ]
+ },
+ {
+  "name": "tile_458",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 160,
+  "y": 112,
+  "w": 16,
+  "h": 16,
+  "frames": 1
+ },
+ {
+  "name": "tile_458_1",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 160,
+  "y": 112,
+  "w": 16,
+  "h": 16,
+  "frames": 1,
+  "pieces": [
+   {
+    "sheet": "spr_tileset_sunnysideworld_16px",
+    "x": 160,
+    "y": 112,
+    "w": 16,
+    "h": 16,
+    "ox": 0,
+    "oy": 0,
+    "t": 1
+   }
+  ]
+ },
+ {
+  "name": "tile_459",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 176,
+  "y": 112,
+  "w": 16,
+  "h": 16,
+  "frames": 1
+ },
+ {
+  "name": "tile_459_1",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 176,
+  "y": 112,
+  "w": 16,
+  "h": 16,
+  "frames": 1,
+  "pieces": [
+   {
+    "sheet": "spr_tileset_sunnysideworld_16px",
+    "x": 176,
+    "y": 112,
+    "w": 16,
+    "h": 16,
+    "ox": 0,
+    "oy": 0,
+    "t": 1
+   }
+  ]
+ },
+ {
+  "name": "tile_521",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 144,
+  "y": 128,
+  "w": 16,
+  "h": 16,
+  "frames": 1
+ },
+ {
+  "name": "tile_521_1",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 144,
+  "y": 128,
+  "w": 16,
+  "h": 16,
+  "frames": 1,
+  "pieces": [
+   {
+    "sheet": "spr_tileset_sunnysideworld_16px",
+    "x": 144,
+    "y": 128,
+    "w": 16,
+    "h": 16,
+    "ox": 0,
+    "oy": 0,
+    "t": 1
+   }
+  ]
+ },
+ {
+  "name": "tile_522",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 160,
+  "y": 128,
+  "w": 16,
+  "h": 16,
+  "frames": 1
+ },
+ {
+  "name": "tile_522_1",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 160,
+  "y": 128,
+  "w": 16,
+  "h": 16,
+  "frames": 1,
+  "pieces": [
+   {
+    "sheet": "spr_tileset_sunnysideworld_16px",
+    "x": 160,
+    "y": 128,
+    "w": 16,
+    "h": 16,
+    "ox": 0,
+    "oy": 0,
+    "t": 1
+   }
+  ]
+ },
+ {
+  "name": "tile_460",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 192,
+  "y": 112,
+  "w": 16,
+  "h": 16,
+  "frames": 1
+ },
+ {
+  "name": "tile_461",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 208,
+  "y": 112,
+  "w": 16,
+  "h": 16,
+  "frames": 1
+ },
+ {
+  "name": "tile_462",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 224,
+  "y": 112,
+  "w": 16,
+  "h": 16,
+  "frames": 1
+ },
+ {
+  "name": "tile_464",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 256,
+  "y": 112,
+  "w": 16,
+  "h": 16,
+  "frames": 1
+ },
+ {
+  "name": "tile_524",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 192,
+  "y": 128,
+  "w": 16,
+  "h": 16,
+  "frames": 1
+ },
+ {
+  "name": "tile_463",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 240,
+  "y": 112,
+  "w": 16,
+  "h": 16,
+  "frames": 1
+ },
+ {
+  "name": "tile_528",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 256,
+  "y": 128,
+  "w": 16,
+  "h": 16,
+  "frames": 1
+ },
+ {
+  "name": "tile_465",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 272,
+  "y": 112,
+  "w": 16,
+  "h": 16,
+  "frames": 1
+ },
+ {
+  "name": "tile_526",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 224,
+  "y": 128,
+  "w": 16,
+  "h": 16,
+  "frames": 1
+ },
+ {
+  "name": "tile_467",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 304,
+  "y": 112,
+  "w": 16,
+  "h": 16,
+  "frames": 1
+ },
+ {
+  "name": "tile_527",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 240,
+  "y": 128,
+  "w": 16,
+  "h": 16,
+  "frames": 1
+ },
+ {
+  "name": "tile_529",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 272,
+  "y": 128,
+  "w": 16,
+  "h": 16,
+  "frames": 1
+ },
+ {
+  "name": "tile_530",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 288,
+  "y": 128,
+  "w": 16,
+  "h": 16,
+  "frames": 1
+ },
+ {
+  "name": "tile_468",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 320,
+  "y": 112,
+  "w": 16,
+  "h": 16,
+  "frames": 1
+ },
+ {
+  "name": "tile_468_1",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 320,
+  "y": 112,
+  "w": 16,
+  "h": 16,
+  "frames": 1,
+  "pieces": [
+   {
+    "sheet": "spr_tileset_sunnysideworld_16px",
+    "x": 320,
+    "y": 112,
+    "w": 16,
+    "h": 16,
+    "ox": 0,
+    "oy": 0,
+    "t": 1
+   }
+  ]
+ },
+ {
+  "name": "tile_469",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 336,
+  "y": 112,
+  "w": 16,
+  "h": 16,
+  "frames": 1
+ },
+ {
+  "name": "tile_469_1",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 336,
+  "y": 112,
+  "w": 16,
+  "h": 16,
+  "frames": 1,
+  "pieces": [
+   {
+    "sheet": "spr_tileset_sunnysideworld_16px",
+    "x": 336,
+    "y": 112,
+    "w": 16,
+    "h": 16,
+    "ox": 0,
+    "oy": 0,
+    "t": 1
+   }
+  ]
+ },
+ {
+  "name": "tile_532",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 320,
+  "y": 128,
+  "w": 16,
+  "h": 16,
+  "frames": 1
+ },
+ {
+  "name": "tile_532_1",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 320,
+  "y": 128,
+  "w": 16,
+  "h": 16,
+  "frames": 1,
+  "pieces": [
+   {
+    "sheet": "spr_tileset_sunnysideworld_16px",
+    "x": 320,
+    "y": 128,
+    "w": 16,
+    "h": 16,
+    "ox": 0,
+    "oy": 0,
+    "t": 1
+   }
+  ]
+ },
+ {
+  "name": "tile_533",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 336,
+  "y": 128,
+  "w": 16,
+  "h": 16,
+  "frames": 1
+ },
+ {
+  "name": "tile_533_1",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 336,
+  "y": 128,
+  "w": 16,
+  "h": 16,
+  "frames": 1,
+  "pieces": [
+   {
+    "sheet": "spr_tileset_sunnysideworld_16px",
+    "x": 336,
+    "y": 128,
+    "w": 16,
+    "h": 16,
+    "ox": 0,
+    "oy": 0,
+    "t": 1
+   }
+  ]
+ },
+ {
+  "name": "tile_398",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 224,
+  "y": 96,
+  "w": 16,
+  "h": 16,
+  "frames": 1
+ },
+ {
+  "name": "tile_398_2",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 224,
+  "y": 96,
+  "w": 16,
+  "h": 16,
+  "frames": 1,
+  "pieces": [
+   {
+    "sheet": "spr_tileset_sunnysideworld_16px",
+    "x": 224,
+    "y": 96,
+    "w": 16,
+    "h": 16,
+    "ox": 0,
+    "oy": 0,
+    "t": 2
+   }
+  ]
+ },
+ {
+  "name": "tile_398_4",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 224,
+  "y": 96,
+  "w": 16,
+  "h": 16,
+  "frames": 1,
+  "pieces": [
+   {
+    "sheet": "spr_tileset_sunnysideworld_16px",
+    "x": 224,
+    "y": 96,
+    "w": 16,
+    "h": 16,
+    "ox": 0,
+    "oy": 0,
+    "t": 4
+   }
+  ]
+ },
+ {
+  "name": "tile_398_6",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 224,
+  "y": 96,
+  "w": 16,
+  "h": 16,
+  "frames": 1,
+  "pieces": [
+   {
+    "sheet": "spr_tileset_sunnysideworld_16px",
+    "x": 224,
+    "y": 96,
+    "w": 16,
+    "h": 16,
+    "ox": 0,
+    "oy": 0,
+    "t": 6
+   }
+  ]
+ },
+ {
+  "name": "tile_399",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 240,
+  "y": 96,
+  "w": 16,
+  "h": 16,
+  "frames": 1
+ },
+ {
+  "name": "tile_399_1",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 240,
+  "y": 96,
+  "w": 16,
+  "h": 16,
+  "frames": 1,
+  "pieces": [
+   {
+    "sheet": "spr_tileset_sunnysideworld_16px",
+    "x": 240,
+    "y": 96,
+    "w": 16,
+    "h": 16,
+    "ox": 0,
+    "oy": 0,
+    "t": 1
+   }
+  ]
+ },
+ {
+  "name": "tile_399_2",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 240,
+  "y": 96,
+  "w": 16,
+  "h": 16,
+  "frames": 1,
+  "pieces": [
+   {
+    "sheet": "spr_tileset_sunnysideworld_16px",
+    "x": 240,
+    "y": 96,
+    "w": 16,
+    "h": 16,
+    "ox": 0,
+    "oy": 0,
+    "t": 2
+   }
+  ]
+ },
+ {
+  "name": "tile_399_3",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 240,
+  "y": 96,
+  "w": 16,
+  "h": 16,
+  "frames": 1,
+  "pieces": [
+   {
+    "sheet": "spr_tileset_sunnysideworld_16px",
+    "x": 240,
+    "y": 96,
+    "w": 16,
+    "h": 16,
+    "ox": 0,
+    "oy": 0,
+    "t": 3
+   }
+  ]
+ },
+ {
+  "name": "tile_102",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 608,
+  "y": 16,
+  "w": 16,
+  "h": 16,
+  "frames": 1
+ },
+ {
+  "name": "tile_1294",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 224,
+  "y": 320,
+  "w": 16,
+  "h": 16,
+  "frames": 1
+ },
+ {
+  "name": "tile_1291",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 176,
+  "y": 320,
+  "w": 16,
+  "h": 16,
+  "frames": 1
+ },
+ {
+  "name": "tile_1292",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 192,
+  "y": 320,
+  "w": 16,
+  "h": 16,
+  "frames": 1
+ },
+ {
+  "name": "tile_1293",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 208,
+  "y": 320,
+  "w": 16,
+  "h": 16,
+  "frames": 1
+ },
+ {
+  "name": "tile_1358",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 224,
+  "y": 336,
+  "w": 16,
+  "h": 16,
+  "frames": 1
+ },
+ {
+  "name": "tile_1355",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 176,
+  "y": 336,
+  "w": 16,
+  "h": 16,
+  "frames": 1
+ },
+ {
+  "name": "tile_1356",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 192,
+  "y": 336,
+  "w": 16,
+  "h": 16,
+  "frames": 1
+ },
+ {
+  "name": "tile_1357",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 208,
+  "y": 336,
+  "w": 16,
+  "h": 16,
+  "frames": 1
+ },
+ {
+  "name": "tile_1166",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 224,
+  "y": 288,
+  "w": 16,
+  "h": 16,
+  "frames": 1
+ },
+ {
+  "name": "tile_1163",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 176,
+  "y": 288,
+  "w": 16,
+  "h": 16,
+  "frames": 1
+ },
+ {
+  "name": "tile_1164",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 192,
+  "y": 288,
+  "w": 16,
+  "h": 16,
+  "frames": 1
+ },
+ {
+  "name": "tile_1165",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 208,
+  "y": 288,
+  "w": 16,
+  "h": 16,
+  "frames": 1
+ },
+ {
+  "name": "tile_1230",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 224,
+  "y": 304,
+  "w": 16,
+  "h": 16,
+  "frames": 1
+ },
+ {
+  "name": "tile_1227",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 176,
+  "y": 304,
+  "w": 16,
+  "h": 16,
+  "frames": 1
+ },
+ {
+  "name": "tile_1228",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 192,
+  "y": 304,
+  "w": 16,
+  "h": 16,
+  "frames": 1
+ },
+ {
+  "name": "tile_1229",
+  "sheet": "spr_tileset_sunnysideworld_16px",
+  "x": 208,
+  "y": 304,
+  "w": 16,
+  "h": 16,
+  "frames": 1
+ },
+ {
+  "name": "spr_deco_tree_01",
+  "sheet": "gm_spr_deco_tree_01",
+  "x": 0,
+  "y": 0,
+  "w": 32,
+  "h": 34,
+  "frames": 4
+ },
+ {
+  "name": "spr_deco_tree_02",
+  "sheet": "gm_spr_deco_tree_02",
+  "x": 0,
+  "y": 0,
+  "w": 28,
+  "h": 43,
+  "frames": 4
  }
 ]
